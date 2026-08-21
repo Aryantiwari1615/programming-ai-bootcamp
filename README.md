@@ -1,2 +1,2 @@
 # programming-ai-bootcamp
-please provide me with platforms from where i can study these topics
+My 8-day journey learning C++, Java, Python and AI/ML.
